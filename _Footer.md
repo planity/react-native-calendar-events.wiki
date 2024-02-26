@@ -1,1 +1,0 @@
-Earn upto $500 login https://evil.com [POC]
